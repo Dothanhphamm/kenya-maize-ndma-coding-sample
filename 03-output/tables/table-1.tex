@@ -1,0 +1,37 @@
+% Requires \usepackage{booktabs}
+\begin{table}[htbp]
+\centering
+\caption{Descriptive statistics}
+\label{tab:kenya-maize-1}
+\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Variable & N & Mean & SD & P25 & Median & P75 \\
+\midrule
+\addlinespace[0.4em]
+\multicolumn{7}{l}{\textit{Prices and outcomes}} \\
+Retail white maize price (KES/kg) & 1,930 & 39.91 & 13.42 & 31.00 & 40.00 & 47.00 \\
+Monthly log price change (pp) & 1,906 & 0.85 & 12.17 & -3.25 & 0.00 & 4.95 \\
+Six-month inflation volatility (pp) & 1,786 & 9.48 & 7.44 & 4.40 & 7.58 & 12.43 \\
+\addlinespace[0.4em]
+\multicolumn{7}{l}{\textit{Planting weather anomalies}} \\
+ERA5 rainfall (mm) & 1,932 & 27.42 & 108.00 & -37.05 & 23.47 & 95.77 \\
+CHIRPS rainfall (mm) & 1,932 & 10.87 & 81.57 & -49.20 & 11.83 & 66.59 \\
+ERA5 temperature (\ensuremath{{}^\circ}C) & 1,932 & -0.09 & 0.41 & -0.40 & -0.07 & 0.19 \\
+\addlinespace[0.4em]
+\multicolumn{7}{l}{\textit{Growing weather anomalies}} \\
+ERA5 rainfall (mm) & 1,932 & 31.47 & 135.54 & -43.01 & 26.16 & 105.17 \\
+CHIRPS rainfall (mm) & 1,932 & 30.58 & 98.65 & -41.86 & 19.36 & 82.32 \\
+ERA5 temperature (\ensuremath{{}^\circ}C) & 1,932 & 0.07 & 0.38 & -0.20 & 0.07 & 0.35 \\
+\addlinespace[0.4em]
+\multicolumn{7}{l}{\textit{Harvest weather anomalies}} \\
+ERA5 rainfall (mm) & 1,932 & 37.81 & 90.58 & -21.59 & 32.75 & 91.24 \\
+CHIRPS rainfall (mm) & 1,932 & 21.89 & 55.85 & -17.25 & 18.62 & 51.05 \\
+ERA5 temperature (\ensuremath{{}^\circ}C) & 1,932 & -0.01 & 0.36 & -0.24 & 0.03 & 0.24 \\
+\bottomrule
+\end{tabular}
+\par\medskip
+\begin{minipage}{0.95\linewidth}
+\footnotesize\textit{Notes.} The calendar spine contains 1,932 location-months across 23 NDMA reporting locations, January 2008 to December 2014. The price and outcome rows use available observations for each variable. Weather rows report signed phase anomalies relative to the 1981-2005 reference fit. Each available location-month has equal weight.
+\end{minipage}
+\end{table}

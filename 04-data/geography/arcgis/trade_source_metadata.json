@@ -1,0 +1,8 @@
+{
+  "source_url": "https://fews.net/east-africa/kenya/production-and-trade-flow-map/august-2008-1/print",
+  "source_sha256": "d1068225da0d646e401b51d30e98ecd058a219b3353e876eec629b5434609005",
+  "georeference_rmse_km": 1.295875915238732,
+  "control_towns": 12,
+  "routes": 35,
+  "markets": 33
+}

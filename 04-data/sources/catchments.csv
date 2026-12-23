@@ -1,0 +1,41 @@
+catchment,origins,source_keys,evidence
+North Rift,Uasin Gishu|Trans Nzoia|Nandi|Mbale and Kapchorwa|Iganga,map1|map2|brief|nbi,Kitale Turbo and Eldoret sit in the producing belt. Table 5.23 also documents the Mbale and Iganga corridor into Kitale and Eldoret.
+West Pokot,West Pokot|Trans Nzoia,map1|brief,West Pokot is on the Kitale to Turkana corridor. Local production is included for the Makutano catchment as a proxy.
+Elgeyo highlands,Elgeyo-Marakwet|Uasin Gishu,map1|brief,Highland local production and the nearby Eldoret surplus hub are used as a regional proxy.
+Baringo,Baringo|Nakuru|Uasin Gishu,map1|brief,Local Baringo production and the adjacent Rift Valley surplus hubs are used as a regional proxy.
+Bomet-Borabu,Bomet|Kericho|Narok,map1|brief,Bomet and neighboring surplus counties form a southwestern producing catchment. The maps do not label its small retail sites.
+Nakuru,Nakuru|Uasin Gishu|Kericho,map1|map2|brief,The maps show Eldoret to Nakuru and identify Nakuru as a grain assembly hub. Kericho is part of the documented surplus belt.
+Narok,Narok|Bomet|Nakuru,map1|brief,Local southwestern producers and the nearby Nakuru assembly hub are used as a regional proxy.
+Bungoma,Bungoma|Trans Nzoia|Mbale and Kapchorwa,map1|map2|brief,Fewer origin polygons represent local surplus around Bungoma and the Kitale and Malaba corridor. The maps show Mbale feeding Malaba.
+Busia,Busia|Iganga,map1|map2,The maps trace Iganga through the Busia crossing. Busia also has local production.
+West Lake,Kakamega|Bungoma|Nandi,map1|brief,Western producing counties on the Eldoret to western Kenya corridor are used as a retail catchment proxy.
+Vihiga,Vihiga|Kakamega|Nandi,map1|brief,Vihiga is assigned local and neighboring western maize production as a regional proxy.
+Kisumu,Uasin Gishu|Nandi|Bungoma|Iganga|Mbale and Kapchorwa,map1|map2|bulletin|nbi,The maps show Eldoret feeding western markets and supplies into Kisumu via Busia. The bulletin describes Kisumu as a deficit market.
+Siaya,Siaya|Bungoma|Trans Nzoia|Iganga,map1|regional|brief|trader08|trader99,The maps show the western trade corridor. Specific retail sites inherit a regional proxy. Trans Nzoia to Siaya is also documented in the historical trader survey.
+South Lake,Homa Bay|Kisii|Nyamira|Bomet,map1|brief,Local South Lake and adjoining surplus producing counties are used as a regional proxy.
+Kisii,Kisii|Nyamira|Bomet|Tarime,map1|nbi,The local southwestern catchment is combined with the Tarime to Kisii route documented at Isebania in Table 5.23.
+Migori,Migori|Kisii|Uasin Gishu|Tarime,map1|nbi,The map shows the Eldoret to Isebania corridor. Table 5.23 identifies Tarime sales into Migori.
+Nairobi,Nakuru|Uasin Gishu|Nyeri|Arusha|Tarime|Mbale and Kapchorwa|Iganga,map1|map2|brief|nbi,The maps show supply into Nairobi from Nakuru and Nyeri and the Arusha to Namanga to Kajiado corridor. Table 5.23 documents the Tarime and eastern Uganda connections.
+Kiambu,Nakuru|Trans Nzoia|Kiambu,trader08|map1,The Nyahururu route to Kiambu and Thika is documented by the trader annex. Local Kiambu production is included for the county proxy.
+Central highlands,Nyeri|Nyandarua|Nakuru,trader08|map1,The trader annex documents the Nakuru and Trans Nzoia corridor through Nyahururu. The proxy includes local production around Nyeri and Nyandarua.
+Nyeri,Nyeri|Nakuru|Trans Nzoia,trader08|map1,The trader annex documents both Nakuru and Trans Nzoia to Nyeri and Karatina via Nyahururu. Local Nyeri production is also included.
+Nyahururu,Nakuru|Trans Nzoia|Nyandarua,trader08|map1,Nyahururu is the assembly stop named for the Nakuru and Trans Nzoia route. It spans the Laikipia and Nyandarua boundary.
+Laikipia,Laikipia|Nyandarua|Nakuru,map1|brief,The regional proxy combines local production and nearby western highland supply.
+Upper Central,Kirinyaga|Embu|Meru|Nyeri,map1|brief,The mapped Meru and Nyeri production belt supports a regional proxy for neighboring central highland markets.
+Muranga,Murang'a|Kiambu|Nyeri,map1|brief,The central highland producing belt is used as a regional proxy.
+Meru,Meru|Embu|Tharaka Nithi,map1|map2,Meru is a named maize distribution and production hub. Adjacent maize areas are used for the county retail sites.
+Embu-Meru,Embu|Meru|Tharaka Nithi,map1|map2,These retail sites inherit a regional proxy for the maize-producing belt around the mapped Meru hub.
+Isiolo-Marsabit,Meru|Laikipia,map1|map2|outlook22,The maps trace the Meru to Isiolo and onward northern corridor. The 2022 outlook identifies Meru and Laikipia as sources for Isiolo and Marsabit.
+Garissa,Meru|Tharaka Nithi|Kitui,map1|map2,The maps trace a large flow from the Meru producing belt into Garissa. Tharaka and Kitui are adjacent growing areas within the wider supply proxy.
+Wajir,Meru|Laikipia|Nakuru,map1|map2|trader08,The maps connect Isiolo and Wajir. The trader annex identifies Rift Valley supply to Wajir. The mapped Mandera corridor can carry other sources.
+Mandera,Meru|Laikipia,map1|map2|outlook16,Domestic corridor proxy via Wajir with uncertain direction and unmeasured Somali and local riverine supply. Low-confidence assignment.
+Lodwar,Trans Nzoia|Uasin Gishu,map1|map2|bulletin,The maps trace the large flow from Kitale to Lodwar. The bulletin describes Lodwar as poorly integrated with other markets.
+Machakos,Machakos|Nakuru|Tarime,trader99|nbi|map2,The trader survey identifies Nakuru as a source to Machakos and Table 5.23 documents Tarime via Isebania. Local maize grows in the southeast.
+Kitui,Kitui|Nakuru|Nyeri,map1|map2|trader99,The maps show inflows along the Nairobi corridor and the trader survey identifies Nakuru to Kitui. Kitui is a second-season producing zone on the FEWS map.
+Makueni,Makueni|Machakos|Nakuru,map1|map2|trader99,Local southeastern sources are combined with the Nairobi to southeast trade corridor as a regional proxy.
+Kajiado,Kajiado|Arusha|Nakuru,map1|map2,The maps connect the Namanga crossing and Arusha to Kajiado and link Nairobi toward Kajiado. Nakuru supplies the Nairobi hub.
+Mombasa,Nakuru|Uasin Gishu|Kilimanjaro,map1|map2|regional,The maps show Nairobi to Mombasa and Moshi through Taveta into the coastal corridor. The Rift Valley supplies the Nairobi hub.
+Taveta Coast,Taita Taveta|Kilimanjaro|Nakuru,map1|map2,The maps show the Moshi to Taveta corridor and Nairobi to coast flows. Voi inherits the Taita Taveta regional catchment.
+South Coast,Kwale|Kilimanjaro|Nakuru,map1|map2|trader08,The coastal corridor and local Kwale growing areas proxy supply to Kwale. The historical trader annex lists Kwale as a destination.
+North Coast,Kilifi|Lamu|Nakuru|Kilimanjaro,map1|map2|trader08|outlook26,The trader annex names Kilifi as a destination and the maps show the Nairobi and Taveta routes to the coast. Lamu inherits a regional proxy.
+Tana River,Meru|Kitui|Tana River,map1|map2|profiles,The lower Tana feed-in from adjacent eastern production is a regional proxy. FEWS identifies Hola as a lower Tana market and describes riverine production. Some maize is irrigated.

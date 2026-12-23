@@ -1,0 +1,22 @@
+source_key,source,locator,url
+map1,FEWS NET Kenya maize season 1 production and flow map,p. 1,https://fews.net/east-africa/kenya/production-and-trade-flow-map/august-2008-1
+map2,FEWS NET Kenya maize season 2 production and flow map,p. 1,https://fews.net/east-africa/kenya/production-and-trade-flow-map/august-2008-2
+brief,FEWS NET Kenya Food Security Brief,Figure 18 and grain basket list p. 24,https://fews.net/sites/default/files/documents/reports/Kenya_Food%20Security_In_Brief_2013_final_0.pdf
+bulletin,FEWS NET Kenya Price Bulletin,Market descriptions,https://fews.net/east-africa/kenya/price-bulletin/november-2013
+regional,FEWS NET East Africa maize supply and market outlook 2023/24,Cross-border context,https://fews.net/east-africa/supply-and-market-outlook/november-2023
+trader08,MSU/World Bank trader annex,Main harvest corridors pp. 32–33,https://ageconsearch.umn.edu/record/55375/files/report_1_annexes-final.pdf
+trader99,Tegemeo trader survey,Destination descriptions p. 13,https://ageconsearch.umn.edu/record/202679/files/tegemeo_workingpaper_2a.pdf
+nbi,Nile Basin Initiative cross-border trade study,Table 5.23 p. 97,https://nilebasin.org/sites/default/files/2023-09/PART%25201%2520CBTC%2520Report.pdf
+outlook22,FEWS NET Kenya December 2022 outlook,Maize sources for Marsabit and Isiolo,https://fews.net/east-africa/kenya/food-security-outlook/december-2022
+outlook16,FEWS NET Kenya June 2016 outlook,Short-rains riverine maize in Mandera,https://fews.net/sites/default/files/documents/reports/KE%20FSO%20June_Final.pdf
+outlook26,FEWS NET Kenya August 2026 outlook update,Coastal prices and local availability,https://fews.net/east-africa/kenya/food-security-outlook-update/august-2026
+profiles,FEWS NET Kenya livelihood profiles,Lower Tana markets and livelihood,https://fews.net/sites/default/files/documents/reports/KE_livelihood_profiles.pdf
+calendar,FEWS NET Kenya Data Book,County and elevation calendars,https://help.fews.net/fde/v3/kenya-country-book
+seasonal,FEWS NET Kenya usual seasonal calendar,Western Rift and southeast crop calendars,https://fews.net/sites/default/files/2024-07/KE-Seasonal-Calendar-202406.pdf
+jrc,FAO JRC crop calendar,Identifiers and crop phase dekads,https://datacatalog.worldbank.org/search/dataset/0066842/crop-calendar-for-africa
+uganda,Uganda Bureau of Statistics historical shape archive,Historical district names as in trade evidence,https://purl.stanford.edu/vg894mz3698
+tanzania,Tanzania districts via geoBoundaries,ADM2 Tarime,https://www.geoboundaries.org/api/current/gbOpen/TZA/ADM2/
+knbs24,KNBS Leading Economic Indicators January 2025,Table 9(a) PDF p. 19,https://www.knbs.or.ke/wp-content/uploads/2025/03/Kenya-Leading-Economic-Indicators-January-2025.pdf#page=19
+knbs25,KNBS Leading Economic Indicators December 2025,Table 9(b) PDF p. 20,https://www.knbs.or.ke/wp-content/uploads/2026/02/Kenya-Leading-Economic-Indicators-December-2025.pdf#page=20
+kabati_knbs,KNBS Leading Economic Indicators December 2023,Kitui Kabati in Tables 9(a) and 9(b) PDF pp. 19–20,https://www.knbs.or.ke/wp-content/uploads/2024/03/Kenya-Leading-Economic-Indicators-December-2023.pdf#page=19
+kabati_location,Kenya Ministry of Health Master Health Facility Registry,Kabati Trading Centre facility coordinates,https://kmhfr.health.go.ke/public/facilities/67e21945-6760-4b2d-a9aa-b31be7132c5b

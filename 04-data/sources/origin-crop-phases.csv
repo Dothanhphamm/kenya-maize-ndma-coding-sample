@@ -1,0 +1,229 @@
+origin,season,phase,start_month,end_month,source_keys,calendar_rule
+Arusha,Maize (Maika/Bimodal),grow,3,6,jrc:2319,dekad converted to containing month
+Arusha,Maize (Maika/Bimodal),harvest,6,8,jrc:2319,dekad converted to containing month
+Arusha,Maize (Maika/Bimodal),plant,3,3,jrc:2319,dekad converted to containing month
+Arusha,Maize (Vuli/Bimodal),grow,11,1,jrc:2319,dekad converted to containing month
+Arusha,Maize (Vuli/Bimodal),harvest,1,2,jrc:2319,dekad converted to containing month
+Arusha,Maize (Vuli/Bimodal),plant,10,11,jrc:2319,dekad converted to containing month
+Baringo,long,grow,5,6,calendar|seasonal,month
+Baringo,long,harvest,7,8,calendar|seasonal,month
+Baringo,long,plant,3,4,calendar|seasonal,month
+Baringo,short,grow,11,12,calendar|seasonal,month
+Baringo,short,harvest,12,1,calendar|seasonal,month
+Baringo,short,plant,9,10,calendar|seasonal,month
+Bomet,early,grow,3,6,calendar,month
+Bomet,early,harvest,7,8,calendar,month
+Bomet,early,plant,1,2,calendar,month
+Bomet,short,grow,11,12,calendar,month
+Bomet,short,harvest,12,1,calendar,month
+Bomet,short,plant,9,10,calendar,month
+Bungoma,long,grow,5,6,calendar|seasonal,month
+Bungoma,long,harvest,7,8,calendar|seasonal,month
+Bungoma,long,plant,3,4,calendar|seasonal,month
+Bungoma,short,grow,11,12,calendar|seasonal,month
+Bungoma,short,harvest,12,1,calendar|seasonal,month
+Bungoma,short,plant,9,10,calendar|seasonal,month
+Busia,long,grow,5,6,calendar|seasonal,month
+Busia,long,harvest,7,8,calendar|seasonal,month
+Busia,long,plant,3,4,calendar|seasonal,month
+Busia,short,grow,11,12,calendar|seasonal,month
+Busia,short,harvest,12,1,calendar|seasonal,month
+Busia,short,plant,9,10,calendar|seasonal,month
+Elgeyo-Marakwet,main,grow,5,9,calendar|seasonal,month
+Elgeyo-Marakwet,main,harvest,10,12,calendar|seasonal,month
+Elgeyo-Marakwet,main,plant,3,4,calendar|seasonal,month
+Embu,long,grow,5,6,calendar|seasonal,month
+Embu,long,harvest,7,8,calendar|seasonal,month
+Embu,long,plant,3,4,calendar|seasonal,month
+Embu,short,grow,11,12,calendar|seasonal,month
+Embu,short,harvest,12,1,calendar|seasonal,month
+Embu,short,plant,9,10,calendar|seasonal,month
+Homa Bay,long,grow,5,6,calendar|seasonal,month
+Homa Bay,long,harvest,7,8,calendar|seasonal,month
+Homa Bay,long,plant,3,4,calendar|seasonal,month
+Homa Bay,short,grow,11,12,calendar|seasonal,month
+Homa Bay,short,harvest,12,1,calendar|seasonal,month
+Homa Bay,short,plant,9,10,calendar|seasonal,month
+Iganga,Maize (South/Main),grow,3,6,jrc:9988,dekad converted to containing month
+Iganga,Maize (South/Main),harvest,6,8,jrc:9988,dekad converted to containing month
+Iganga,Maize (South/Main),plant,3,3,jrc:9988,dekad converted to containing month
+Iganga,Maize (South/Second),grow,10,1,jrc:9988,dekad converted to containing month
+Iganga,Maize (South/Second),harvest,1,1,jrc:9988,dekad converted to containing month
+Iganga,Maize (South/Second),plant,8,10,jrc:9988,dekad converted to containing month
+Kajiado,long,grow,5,6,calendar|seasonal,month
+Kajiado,long,harvest,7,8,calendar|seasonal,month
+Kajiado,long,plant,3,4,calendar|seasonal,month
+Kajiado,short,grow,12,1,calendar|seasonal,month
+Kajiado,short,harvest,2,3,calendar|seasonal,month
+Kajiado,short,plant,10,11,calendar|seasonal,month
+Kakamega,long,grow,5,6,calendar|seasonal,month
+Kakamega,long,harvest,7,8,calendar|seasonal,month
+Kakamega,long,plant,3,4,calendar|seasonal,month
+Kakamega,short,grow,11,12,calendar|seasonal,month
+Kakamega,short,harvest,12,1,calendar|seasonal,month
+Kakamega,short,plant,9,10,calendar|seasonal,month
+Kericho,main,grow,5,9,calendar|seasonal,month
+Kericho,main,harvest,10,12,calendar|seasonal,month
+Kericho,main,plant,3,4,calendar|seasonal,month
+Kiambu,long,grow,5,6,calendar|seasonal,month
+Kiambu,long,harvest,7,8,calendar|seasonal,month
+Kiambu,long,plant,3,4,calendar|seasonal,month
+Kiambu,short,grow,11,12,calendar|seasonal,month
+Kiambu,short,harvest,12,1,calendar|seasonal,month
+Kiambu,short,plant,9,10,calendar|seasonal,month
+Kilifi,long,grow,5,6,calendar|seasonal,month
+Kilifi,long,harvest,7,8,calendar|seasonal,month
+Kilifi,long,plant,3,4,calendar|seasonal,month
+Kilifi,short,grow,12,1,calendar|seasonal,month
+Kilifi,short,harvest,2,3,calendar|seasonal,month
+Kilifi,short,plant,10,11,calendar|seasonal,month
+Kilimanjaro,Maize (Maika/Bimodal),grow,4,6,jrc:166,dekad converted to containing month
+Kilimanjaro,Maize (Maika/Bimodal),harvest,6,8,jrc:166,dekad converted to containing month
+Kilimanjaro,Maize (Maika/Bimodal),plant,3,4,jrc:166,dekad converted to containing month
+Kilimanjaro,Maize (Vuli/Bimodal),grow,11,1,jrc:166,dekad converted to containing month
+Kilimanjaro,Maize (Vuli/Bimodal),harvest,1,2,jrc:166,dekad converted to containing month
+Kilimanjaro,Maize (Vuli/Bimodal),plant,10,11,jrc:166,dekad converted to containing month
+Kirinyaga,long,grow,5,6,calendar|seasonal,month
+Kirinyaga,long,harvest,7,8,calendar|seasonal,month
+Kirinyaga,long,plant,3,4,calendar|seasonal,month
+Kirinyaga,short,grow,11,12,calendar|seasonal,month
+Kirinyaga,short,harvest,12,1,calendar|seasonal,month
+Kirinyaga,short,plant,9,10,calendar|seasonal,month
+Kisii,long,grow,5,6,calendar|seasonal,month
+Kisii,long,harvest,7,8,calendar|seasonal,month
+Kisii,long,plant,3,4,calendar|seasonal,month
+Kisii,short,grow,11,12,calendar|seasonal,month
+Kisii,short,harvest,12,1,calendar|seasonal,month
+Kisii,short,plant,9,10,calendar|seasonal,month
+Kitui,long,grow,5,6,calendar|seasonal,month
+Kitui,long,harvest,7,8,calendar|seasonal,month
+Kitui,long,plant,3,4,calendar|seasonal,month
+Kitui,short,grow,12,1,calendar|seasonal,month
+Kitui,short,harvest,2,3,calendar|seasonal,month
+Kitui,short,plant,10,11,calendar|seasonal,month
+Kwale,long,grow,5,6,calendar|seasonal,month
+Kwale,long,harvest,7,8,calendar|seasonal,month
+Kwale,long,plant,3,4,calendar|seasonal,month
+Kwale,short,grow,12,1,calendar|seasonal,month
+Kwale,short,harvest,2,3,calendar|seasonal,month
+Kwale,short,plant,10,11,calendar|seasonal,month
+Laikipia,long,grow,5,6,calendar|seasonal,month
+Laikipia,long,harvest,7,8,calendar|seasonal,month
+Laikipia,long,plant,3,4,calendar|seasonal,month
+Laikipia,short,grow,11,12,calendar|seasonal,month
+Laikipia,short,harvest,12,1,calendar|seasonal,month
+Laikipia,short,plant,9,10,calendar|seasonal,month
+Lamu,long,grow,5,6,calendar|seasonal,month
+Lamu,long,harvest,7,8,calendar|seasonal,month
+Lamu,long,plant,3,4,calendar|seasonal,month
+Lamu,short,grow,12,1,calendar|seasonal,month
+Lamu,short,harvest,2,3,calendar|seasonal,month
+Lamu,short,plant,10,11,calendar|seasonal,month
+Machakos,long,grow,5,6,calendar|seasonal,month
+Machakos,long,harvest,7,8,calendar|seasonal,month
+Machakos,long,plant,3,4,calendar|seasonal,month
+Machakos,short,grow,12,1,calendar|seasonal,month
+Machakos,short,harvest,2,3,calendar|seasonal,month
+Machakos,short,plant,10,11,calendar|seasonal,month
+Makueni,long,grow,5,6,calendar|seasonal,month
+Makueni,long,harvest,7,8,calendar|seasonal,month
+Makueni,long,plant,3,4,calendar|seasonal,month
+Makueni,short,grow,12,1,calendar|seasonal,month
+Makueni,short,harvest,2,3,calendar|seasonal,month
+Makueni,short,plant,10,11,calendar|seasonal,month
+Mbale and Kapchorwa,Maize (South/Main),grow,3,6,jrc:9983,dekad converted to containing month
+Mbale and Kapchorwa,Maize (South/Main),harvest,6,7,jrc:9983,dekad converted to containing month
+Mbale and Kapchorwa,Maize (South/Main),plant,3,3,jrc:9983,dekad converted to containing month
+Mbale and Kapchorwa,Maize (South/Second),grow,10,1,jrc:9983,dekad converted to containing month
+Mbale and Kapchorwa,Maize (South/Second),harvest,1,1,jrc:9983,dekad converted to containing month
+Mbale and Kapchorwa,Maize (South/Second),plant,8,10,jrc:9983,dekad converted to containing month
+Meru,long,grow,5,6,calendar|seasonal,month
+Meru,long,harvest,7,8,calendar|seasonal,month
+Meru,long,plant,3,4,calendar|seasonal,month
+Meru,short,grow,11,12,calendar|seasonal,month
+Meru,short,harvest,12,1,calendar|seasonal,month
+Meru,short,plant,9,10,calendar|seasonal,month
+Migori,long,grow,5,6,calendar|seasonal,month
+Migori,long,harvest,7,8,calendar|seasonal,month
+Migori,long,plant,3,4,calendar|seasonal,month
+Migori,short,grow,11,12,calendar|seasonal,month
+Migori,short,harvest,12,1,calendar|seasonal,month
+Migori,short,plant,9,10,calendar|seasonal,month
+Murang'a,long,grow,5,6,calendar|seasonal,month
+Murang'a,long,harvest,7,8,calendar|seasonal,month
+Murang'a,long,plant,3,4,calendar|seasonal,month
+Murang'a,short,grow,11,12,calendar|seasonal,month
+Murang'a,short,harvest,12,1,calendar|seasonal,month
+Murang'a,short,plant,9,10,calendar|seasonal,month
+Nakuru,main,grow,5,9,calendar|seasonal,month
+Nakuru,main,harvest,10,12,calendar|seasonal,month
+Nakuru,main,plant,3,4,calendar|seasonal,month
+Nandi,main,grow,5,9,calendar|seasonal,month
+Nandi,main,harvest,10,12,calendar|seasonal,month
+Nandi,main,plant,3,4,calendar|seasonal,month
+Narok,early,grow,3,6,calendar,month
+Narok,early,harvest,7,8,calendar,month
+Narok,early,plant,1,2,calendar,month
+Narok,short,grow,11,12,calendar,month
+Narok,short,harvest,12,1,calendar,month
+Narok,short,plant,9,10,calendar,month
+Nyamira,long,grow,5,6,calendar|seasonal,month
+Nyamira,long,harvest,7,8,calendar|seasonal,month
+Nyamira,long,plant,3,4,calendar|seasonal,month
+Nyamira,short,grow,11,12,calendar|seasonal,month
+Nyamira,short,harvest,12,1,calendar|seasonal,month
+Nyamira,short,plant,9,10,calendar|seasonal,month
+Nyandarua,main,grow,5,9,calendar|seasonal,month
+Nyandarua,main,harvest,10,12,calendar|seasonal,month
+Nyandarua,main,plant,3,4,calendar|seasonal,month
+Nyeri,long,grow,5,6,calendar|seasonal,month
+Nyeri,long,harvest,7,8,calendar|seasonal,month
+Nyeri,long,plant,3,4,calendar|seasonal,month
+Nyeri,short,grow,11,12,calendar|seasonal,month
+Nyeri,short,harvest,12,1,calendar|seasonal,month
+Nyeri,short,plant,9,10,calendar|seasonal,month
+Siaya,long,grow,5,6,calendar|seasonal,month
+Siaya,long,harvest,7,8,calendar|seasonal,month
+Siaya,long,plant,3,4,calendar|seasonal,month
+Siaya,short,grow,11,12,calendar|seasonal,month
+Siaya,short,harvest,12,1,calendar|seasonal,month
+Siaya,short,plant,9,10,calendar|seasonal,month
+Taita Taveta,long,grow,5,6,calendar|seasonal,month
+Taita Taveta,long,harvest,7,8,calendar|seasonal,month
+Taita Taveta,long,plant,3,4,calendar|seasonal,month
+Taita Taveta,short,grow,12,1,calendar|seasonal,month
+Taita Taveta,short,harvest,2,3,calendar|seasonal,month
+Taita Taveta,short,plant,10,11,calendar|seasonal,month
+Tana River,long,grow,5,6,calendar|seasonal,month
+Tana River,long,harvest,7,8,calendar|seasonal,month
+Tana River,long,plant,3,4,calendar|seasonal,month
+Tana River,short,grow,12,1,calendar|seasonal,month
+Tana River,short,harvest,2,3,calendar|seasonal,month
+Tana River,short,plant,10,11,calendar|seasonal,month
+Tarime,Maize (Maika/Bimodal),grow,3,6,jrc:2321,dekad converted to containing month
+Tarime,Maize (Maika/Bimodal),harvest,6,7,jrc:2321,dekad converted to containing month
+Tarime,Maize (Maika/Bimodal),plant,3,3,jrc:2321,dekad converted to containing month
+Tarime,Maize (Vuli/Bimodal),grow,10,1,jrc:2321,dekad converted to containing month
+Tarime,Maize (Vuli/Bimodal),harvest,1,2,jrc:2321,dekad converted to containing month
+Tarime,Maize (Vuli/Bimodal),plant,9,10,jrc:2321,dekad converted to containing month
+Tharaka Nithi,long,grow,5,6,calendar|seasonal,month
+Tharaka Nithi,long,harvest,7,8,calendar|seasonal,month
+Tharaka Nithi,long,plant,3,4,calendar|seasonal,month
+Tharaka Nithi,short,grow,11,12,calendar|seasonal,month
+Tharaka Nithi,short,harvest,12,1,calendar|seasonal,month
+Tharaka Nithi,short,plant,9,10,calendar|seasonal,month
+Trans Nzoia,main,grow,5,9,calendar|seasonal,month
+Trans Nzoia,main,harvest,10,12,calendar|seasonal,month
+Trans Nzoia,main,plant,3,4,calendar|seasonal,month
+Uasin Gishu,main,grow,5,9,calendar|seasonal,month
+Uasin Gishu,main,harvest,10,12,calendar|seasonal,month
+Uasin Gishu,main,plant,3,4,calendar|seasonal,month
+Vihiga,long,grow,5,6,calendar|seasonal,month
+Vihiga,long,harvest,7,8,calendar|seasonal,month
+Vihiga,long,plant,3,4,calendar|seasonal,month
+Vihiga,short,grow,11,12,calendar|seasonal,month
+Vihiga,short,harvest,12,1,calendar|seasonal,month
+Vihiga,short,plant,9,10,calendar|seasonal,month
+West Pokot,main,grow,5,9,calendar|seasonal,month
+West Pokot,main,harvest,10,12,calendar|seasonal,month
+West Pokot,main,plant,3,4,calendar|seasonal,month

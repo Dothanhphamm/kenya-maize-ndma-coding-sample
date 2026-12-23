@@ -1,0 +1,4 @@
+numpy==2.2.6
+PyMuPDF==2.1
+pyshp==3.1.8
+shapely==2.2.0

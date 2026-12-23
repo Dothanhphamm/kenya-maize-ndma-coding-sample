@@ -1,0 +1,24 @@
+market_id,market,reporting_area,coordinate_county,catchment,geography_flag,basis
+178884,Baringo,Baringo,Isiolo,Baringo,1,Series label and historic FEWS Baringo reporting support the county proxy despite the Isiolo coordinate.
+178885,Embu-Mbeere,Embu,Embu,Embu-Meru,0,Use the Embu-Meru producing belt for Mbeere.
+57887,Garissa,Garissa,Garissa,Garissa,0,Use the documented Meru to Garissa route and adjoining origin areas.
+57923,Isiolo,Isiolo,Isiolo,Isiolo-Marsabit,0,Use the Meru to Isiolo corridor and adjoining Laikipia.
+178886,Kajiado,Kajiado,Kajiado,Kajiado,0,Use the Namanga and Kajiado corridor.
+178887,Kilifi,Kilifi,Offshore or outside polygon,North Coast,1,Use the Kilifi series label and historic coastal trade with Tanzania. Archive county field is blank.
+58002,Kitui,Kitui,Kitui,Kitui,0,Use the eastern and Nairobi to Kitui corridors.
+178888,Kwale,Kwale,Kwale,South Coast,0,Use the Kwale proxy and the historic coast-Tanzania trade.
+178889,Laikipia,Laikipia,Laikipia,Laikipia,0,Use the Laikipia and nearby highland supply proxy.
+178890,Lamu,Lamu,Lamu,North Coast,0,Use the North Coast regional proxy for the Lamu reporting series.
+178891,Makueni,Makueni,Marsabit,Makueni,1,Series label and archive county support the Makueni proxy despite the Marsabit coordinate.
+178867,Mandera,Mandera,Mandera,Mandera,0,Use the domestic northern corridor as a proxy for the county. Other supply routes remain unobserved.
+178866,Marsabit,Marsabit,Marsabit,Isiolo-Marsabit,0,Use the shared Meru and Laikipia northern supply corridor.
+178892,Meru,Meru,Meru,Meru,0,Use the Meru hub and neighbouring producing areas.
+210520,Narok,Narok,Narok,Narok,0,Use the Narok and nearby southwestern production proxy.
+178893,Nyeri-Kieni,Nyeri,Nyeri,Nyeri,0,Use the Nyeri and Nyahururu to Rift Valley supply corridor for Kieni.
+178894,Samburu,Samburu,Kiambu,Laikipia,1,Historic FEWS reports use the Samburu pastoral label. Use the adjacent Laikipia highland supply proxy given the conflicting Kiambu coordinate.
+178895,Taita Taveta,Taita Taveta,Taita Taveta,Taveta Coast,0,Use the documented Moshi to Taveta and coastal supply corridors.
+178896,Tana River,Tana River,Tana River,Tana River,0,Use the lower Tana and eastern production proxy.
+178897,Tharaka Nithi,Tharaka Nithi,Tharaka Nithi,Embu-Meru,0,Use the Embu-Meru producing belt including Tharaka Nithi.
+58198,Turkana,Turkana,Turkana,Lodwar,0,Use the Kitale to Lodwar corridor supported by the archive point in Turkana Central.
+178898,Wajir,Wajir,Wajir,Wajir,0,Use the Isiolo-Wajir and Rift Valley supply corridor proxy.
+178899,West Pokot,West Pokot,West Pokot,West Pokot,0,Use the Kitale to Turkana corridor and adjoining growing areas.

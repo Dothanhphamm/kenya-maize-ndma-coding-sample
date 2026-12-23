@@ -1,6 +1,6 @@
 # Project structure
 
-The complete project is preserved inside `kenya-maize-ndma-coding-sample.zip` under the root folder `Do_Pham_Kenya_Maize_NDMA_Final_Coding_Sample/`.
+The complete project is available as browsable files in this repository. The same files are also preserved in `kenya-maize-ndma-coding-sample.zip` under the root folder `Do_Pham_Kenya_Maize_NDMA_Final_Coding_Sample/`.
 
 ```text
 README.md

@@ -1,0 +1,41 @@
+% Requires \usepackage{booktabs}
+\begin{table}[htbp]
+\centering
+\caption{Static weather regressions}
+\label{tab:kenya-maize-2}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Weather change & \shortstack{Inflation \\ ERA5} & \shortstack{Inflation \\ CHIRPS} & \shortstack{Volatility \\ ERA5} & \shortstack{Volatility \\ CHIRPS} \\
+\midrule
+\addlinespace[0.4em]
+\multicolumn{5}{l}{\textit{Planting}} \\
+Rainfall shortfall (50 mm) & \shortstack[r]{0.618 \\ (0.466)} & \shortstack[r]{-0.117 \\ (0.701)} & \shortstack[r]{1.141*** \\ (0.358)} & \shortstack[r]{0.497 \\ (0.505)} \\
+Rainfall excess (50 mm) & \shortstack[r]{-0.540 \\ (0.386)} & \shortstack[r]{-0.183 \\ (0.549)} & \shortstack[r]{0.077 \\ (0.260)} & \shortstack[r]{0.096 \\ (0.462)} \\
+Cool deviation (1 \ensuremath{{}^\circ}C) & \shortstack[r]{0.573 \\ (2.540)} & \shortstack[r]{-1.815 \\ (1.679)} & \shortstack[r]{0.303 \\ (1.891)} & \shortstack[r]{-1.477 \\ (1.427)} \\
+Warm deviation (1 \ensuremath{{}^\circ}C) & \shortstack[r]{3.455 \\ (2.491)} & \shortstack[r]{4.044 \\ (2.915)} & \shortstack[r]{-5.362** \\ (2.521)} & \shortstack[r]{-3.824 \\ (2.654)} \\
+\addlinespace[0.4em]
+\multicolumn{5}{l}{\textit{Growing}} \\
+Rainfall shortfall (50 mm) & \shortstack[r]{0.123 \\ (0.135)} & \shortstack[r]{-0.216 \\ (0.458)} & \shortstack[r]{-0.118 \\ (0.176)} & \shortstack[r]{-1.091** \\ (0.431)} \\
+Rainfall excess (50 mm) & \shortstack[r]{-0.230 \\ (0.212)} & \shortstack[r]{0.109 \\ (0.188)} & \shortstack[r]{-0.374 \\ (0.233)} & \shortstack[r]{0.120 \\ (0.371)} \\
+Cool deviation (1 \ensuremath{{}^\circ}C) & \shortstack[r]{2.329 \\ (2.425)} & \shortstack[r]{2.435 \\ (2.344)} & \shortstack[r]{-1.732 \\ (3.673)} & \shortstack[r]{-3.348 \\ (3.559)} \\
+Warm deviation (1 \ensuremath{{}^\circ}C) & \shortstack[r]{0.625 \\ (2.637)} & \shortstack[r]{2.784 \\ (2.430)} & \shortstack[r]{-5.315*** \\ (1.738)} & \shortstack[r]{-3.659** \\ (1.492)} \\
+\addlinespace[0.4em]
+\multicolumn{5}{l}{\textit{Harvest}} \\
+Rainfall shortfall (50 mm) & \shortstack[r]{-0.136 \\ (0.511)} & \shortstack[r]{-0.480 \\ (0.918)} & \shortstack[r]{0.822** \\ (0.366)} & \shortstack[r]{0.772 \\ (0.949)} \\
+Rainfall excess (50 mm) & \shortstack[r]{0.448 \\ (0.326)} & \shortstack[r]{0.978 \\ (0.842)} & \shortstack[r]{0.167 \\ (0.342)} & \shortstack[r]{0.129 \\ (0.399)} \\
+Cool deviation (1 \ensuremath{{}^\circ}C) & \shortstack[r]{-1.459 \\ (2.414)} & \shortstack[r]{-2.007 \\ (2.836)} & \shortstack[r]{3.028 \\ (2.584)} & \shortstack[r]{3.153 \\ (2.209)} \\
+Warm deviation (1 \ensuremath{{}^\circ}C) & \shortstack[r]{-5.586** \\ (2.156)} & \shortstack[r]{-6.930** \\ (2.681)} & \shortstack[r]{-0.782 \\ (2.394)} & \shortstack[r]{-1.511 \\ (2.651)} \\
+\addlinespace[0.4em]
+\multicolumn{5}{l}{\textit{Model fit}} \\
+Observations & 1,906 & 1,906 & 1,786 & 1,786 \\
+Reporting locations & 23 & 23 & 23 & 23 \\
+Reduction in MSE (\%) & 1.13 & 0.91 & 4.18 & 3.80 \\
+Joint weather test (p) & \textless{}0.001 & \textless{}0.001 & \textless{}0.001 & \textless{}0.001 \\
+\bottomrule
+\end{tabular}
+\par\medskip
+\begin{minipage}{0.95\linewidth}
+\footnotesize\textit{Notes.} Each specification includes location and year-month fixed effects. Both rainfall specifications use ERA5 temperature. Coefficients are in percentage points per indicated weather change. Parentheses give 12-month Bartlett calendar HAC standard errors. * p \textless{} 0.10, ** p \textless{} 0.05, *** p \textless{} 0.01, pointwise. MSE reduction compares each model with its weather-free counterpart on the same sample. Static ERA5 is the main specification.
+\end{minipage}
+\end{table}

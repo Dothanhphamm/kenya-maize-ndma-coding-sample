@@ -1,0 +1,55 @@
+weighting,catchment,origins,origin,mapspam_rainfed_maize_ha,weight
+equal,Baringo,Baringo|Nakuru|Uasin Gishu,Baringo,20499.9999575615,0.333333333333333
+equal,Baringo,Baringo|Nakuru|Uasin Gishu,Nakuru,68334.2002639771,0.333333333333333
+equal,Baringo,Baringo|Nakuru|Uasin Gishu,Uasin Gishu,58628.7998580933,0.333333333333333
+equal,Embu-Meru,Embu|Meru|Tharaka Nithi,Embu,20266.0002681762,0.333333333333333
+equal,Embu-Meru,Embu|Meru|Tharaka Nithi,Meru,32739.3007202148,0.333333333333333
+equal,Embu-Meru,Embu|Meru|Tharaka Nithi,Tharaka Nithi,30110.6001021862,0.333333333333333
+equal,Garissa,Meru|Tharaka Nithi|Kitui,Kitui,80043.3997344971,0.333333333333333
+equal,Garissa,Meru|Tharaka Nithi|Kitui,Meru,32739.3007202148,0.333333333333333
+equal,Garissa,Meru|Tharaka Nithi|Kitui,Tharaka Nithi,30110.6001021862,0.333333333333333
+equal,Isiolo-Marsabit,Meru|Laikipia,Laikipia,31966.6999464035,0.5
+equal,Isiolo-Marsabit,Meru|Laikipia,Meru,32739.3007202148,0.5
+equal,Kajiado,Kajiado|Arusha|Nakuru,Arusha,30196.9999894649,0.333333333333333
+equal,Kajiado,Kajiado|Arusha|Nakuru,Kajiado,39719.9998283386,0.333333333333333
+equal,Kajiado,Kajiado|Arusha|Nakuru,Nakuru,68334.2002639771,0.333333333333333
+equal,Kitui,Kitui|Nakuru|Nyeri,Kitui,80043.3997344971,0.333333333333333
+equal,Kitui,Kitui|Nakuru|Nyeri,Nakuru,68334.2002639771,0.333333333333333
+equal,Kitui,Kitui|Nakuru|Nyeri,Nyeri,22253.200304985,0.333333333333333
+equal,Laikipia,Laikipia|Nyandarua|Nakuru,Laikipia,31966.6999464035,0.333333333333333
+equal,Laikipia,Laikipia|Nyandarua|Nakuru,Nakuru,68334.2002639771,0.333333333333333
+equal,Laikipia,Laikipia|Nyandarua|Nakuru,Nyandarua,12357.9998912811,0.333333333333333
+equal,Lodwar,Trans Nzoia|Uasin Gishu,Trans Nzoia,83890.9981079102,0.5
+equal,Lodwar,Trans Nzoia|Uasin Gishu,Uasin Gishu,58628.7998580933,0.5
+equal,Makueni,Makueni|Machakos|Nakuru,Machakos,183960.399749756,0.333333333333333
+equal,Makueni,Makueni|Machakos|Nakuru,Makueni,80119.2002887726,0.333333333333333
+equal,Makueni,Makueni|Machakos|Nakuru,Nakuru,68334.2002639771,0.333333333333333
+equal,Mandera,Meru|Laikipia,Laikipia,31966.6999464035,0.5
+equal,Mandera,Meru|Laikipia,Meru,32739.3007202148,0.5
+equal,Meru,Meru|Embu|Tharaka Nithi,Embu,20266.0002681762,0.333333333333333
+equal,Meru,Meru|Embu|Tharaka Nithi,Meru,32739.3007202148,0.333333333333333
+equal,Meru,Meru|Embu|Tharaka Nithi,Tharaka Nithi,30110.6001021862,0.333333333333333
+equal,Narok,Narok|Bomet|Nakuru,Bomet,20743.4998791218,0.333333333333333
+equal,Narok,Narok|Bomet|Nakuru,Nakuru,68334.2002639771,0.333333333333333
+equal,Narok,Narok|Bomet|Nakuru,Narok,79621.0001672208,0.333333333333333
+equal,North Coast,Kilifi|Lamu|Nakuru|Kilimanjaro,Kilifi,36762.000518091,0.25
+equal,North Coast,Kilifi|Lamu|Nakuru|Kilimanjaro,Kilimanjaro,32995.2002261728,0.25
+equal,North Coast,Kilifi|Lamu|Nakuru|Kilimanjaro,Lamu,4850.90005207062,0.25
+equal,North Coast,Kilifi|Lamu|Nakuru|Kilimanjaro,Nakuru,68334.2002639771,0.25
+equal,Nyeri,Nyeri|Nakuru|Trans Nzoia,Nakuru,68334.2002639771,0.333333333333333
+equal,Nyeri,Nyeri|Nakuru|Trans Nzoia,Nyeri,22253.200304985,0.333333333333333
+equal,Nyeri,Nyeri|Nakuru|Trans Nzoia,Trans Nzoia,83890.9981079102,0.333333333333333
+equal,South Coast,Kwale|Kilimanjaro|Nakuru,Kilimanjaro,32995.2002261728,0.333333333333333
+equal,South Coast,Kwale|Kilimanjaro|Nakuru,Kwale,10647.8999979049,0.333333333333333
+equal,South Coast,Kwale|Kilimanjaro|Nakuru,Nakuru,68334.2002639771,0.333333333333333
+equal,Tana River,Meru|Kitui|Tana River,Kitui,80043.3997344971,0.333333333333333
+equal,Tana River,Meru|Kitui|Tana River,Meru,32739.3007202148,0.333333333333333
+equal,Tana River,Meru|Kitui|Tana River,Tana River,2299.00000357628,0.333333333333333
+equal,Taveta Coast,Taita Taveta|Kilimanjaro|Nakuru,Kilimanjaro,32995.2002261728,0.333333333333333
+equal,Taveta Coast,Taita Taveta|Kilimanjaro|Nakuru,Nakuru,68334.2002639771,0.333333333333333
+equal,Taveta Coast,Taita Taveta|Kilimanjaro|Nakuru,Taita Taveta,16038.400013566,0.333333333333333
+equal,Wajir,Meru|Laikipia|Nakuru,Laikipia,31966.6999464035,0.333333333333333
+equal,Wajir,Meru|Laikipia|Nakuru,Meru,32739.3007202148,0.333333333333333
+equal,Wajir,Meru|Laikipia|Nakuru,Nakuru,68334.2002639771,0.333333333333333
+equal,West Pokot,West Pokot|Trans Nzoia,Trans Nzoia,83890.9981079102,0.5
+equal,West Pokot,West Pokot|Trans Nzoia,West Pokot,20438.2999992371,0.5
